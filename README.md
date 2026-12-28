@@ -32,9 +32,3 @@ Step-by-step guide: [Golden_Gypsophila_Code.pdf](./Golden_Gypsophila_Code.pdf)
 ---
 
 Want one made for someone special, with their name or your message in it? Custom reels on request: DM [@arpita_techai](https://instagram.com/arpita_techai) or use the collab email in my bio.
-
-## 🧸 Sorry Teddy
-
-A multilingual “sorry” letter that unfolds into a teddy holding a heart. Made by **Arpita Tech AI** and shared here by **aarukarohan**.
-
-Run it with `pip install -r sorry-teddy/requirements.txt` followed by `python sorry-teddy/sorry_teddy.py`. See the [project guide](./sorry-teddy/README.md).
